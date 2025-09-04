@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shpp.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet">
+    <script src="script.js" defer></script>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <title>Document</title>
+    <script>document.addEventListener("DOMContentLoaded", function() {
+        const form = document.getElementById("reach-out-form");
+        const submitButton = document.getElementById("reach-out-form-submit-button");
+        const nameField = document.getElementById("reach-out-form-name-feild");
+        const emailField = document.getElementById("reach-out-form-email-feild");
+        const phoneField = document.getElementById("reach-out-form-phone-feild");
+    
+        // Function to check if all required fields are filled
+        function checkFormValidity() {
+            if (nameField.value.trim() !== "" && emailField.value.trim() !== "" && phoneField.value.trim() !== "") {
+                submitButton.disabled = false;
+            } else {
+                submitButton.disabled = true;
+            }
+        }
+    
+        // Attach input event listeners to required fields
+        nameField.addEventListener("input", checkFormValidity);
+        emailField.addEventListener("input", checkFormValidity);
+        phoneField.addEventListener("input", checkFormValidity);
+    });
+    </script>
+    <style>#parallax-section {
+        position: relative;
+        height: 50vh; /* Full height of the viewport */
+        overflow: hidden; /* Hide overflow */
+    }
+    
+    .parallax-background {
+        background-image: url('https://i.pinimg.com/originals/6c/32/22/6c3222d2159503fdb3e48e8809f4fdd2.jpg'); /* Replace with your image path */
+        height: 100%; /* Full height */
+        width: 100%; /* Full width */
+        background-attachment: fixed; /* Fixes the background image */
+        background-position: center; /* Center the background image */
+        background-repeat: no-repeat; /* Prevent repeating of the image */
+        background-size: cover; /* Cover the whole section */
+        position: absolute; /* Position it absolutely */
+        top: 0; /* Align to top */
+        left: 0; /* Align to left */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+</head>
+<body>
+    <header id="head">
+        <!---<a href="#"><i class="bi bi-search-heart"></i>></a>-->
+        <a href="#" class="sign"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search-heart" viewBox="0 0 16 16">
+            <path d="M6.5 4.482c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.69 0-5.018"/>
+            <path d="M13 6.5a6.47 6.47 0 0 1-1.258 3.844q.06.044.115.098l3.85 3.85a1 1 0 0 1-1.414 1.415l-3.85-3.85a1 1 0 0 1-.1-.115h.002A6.5 6.5 0 1 1 13 6.5M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11"/>
+        </svg></a>
+        <a href="#" class="logo"><h1>Shop</h1></a>
+        <div class="socials" style="a{cursor: pointer; }">
+            <a href="https://www.instagram.com"><i class="ri-instagram-fill"></i></a>
+            <a href="https://www.instagram.com"><i class="ri-twitter-fill"></i></a>
+            <a href="https://www.instagram.com"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+            <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+        </div>
+</header>
+<nav id="desktop-nav">
+    <ul>
+        <li><a href="shp.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li class="drop-down-menu-nav-shop-main"><a href="#">SHOP <i class="ri-arrow-down-s-line"></i></a>
+            <ul class="drop-down-menu-nav-shop" style="a{
+                cursor: pointer;
+            }">
+                <li><a href="skincare.html">SKINCARE</a></li>
+                <LI><a href="apparel.html">APPAREAL</a></LI>
+                <LI><a href="accer.html">ACCESSORIES</a></LI>
+                <LI><a href="bestseller.html">BESTSELLER</a></LI>
+                <LI><a href="allcollections.html">ALL COLLECTIONS</a></LI>
+            </ul>
+        </li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+
+    </ul>
+
+    </nav>
+<section id="parallax-section" class="parallax-effect">
+    <div class="parallax-background"><h1 style="color: white; font-size: 60px; font-weight: lighter;">Contacts</h1></div>
+  </section>
+  
+<section id="contact-info">
+    <div class="contact-info-address">
+        <h1>WHERE ARE WE?</h1>
+        <h4>33 E 18th St, New York, NY 10003, United States</h4>
+        <button onclick="openGoogleMaps()">FIND US ON MAPS</button>
+    </div>
+    <div class="contact-info-address">
+        <h1>BUSINESS HOURS</h1>
+        <h4>MON-FRI 09:00 AM -5:00 PM <br>  SAT 09:00 AM - 12:00 PM <br>SUNDAY CLOSED</h4>
+    </div>
+    <div class="contact-info-address">
+        <h1>BOOK AN APPOINTMENT</h1>
+        <h4>If you need more informations or a consultation please book a free 15 min. zoom call and we will help you.</h4>
+        <button onclick="booknow()">BOOK NOW</button>
+    </div>
+
+</section>
+<section id="reach-out-section">
+    <h1>Reach out</h1>
+    <h4>Share information about your contact. Where they can reach you out? E-mail, phone etc.</h4>
+    <form id="reach-out-form">
+        <table border="0" align="center" cell-spacing="" width="100%">
+            <tr>
+                <td><input autocomplete="name" type="text" id="reach-out-form-name-feild" name="name" placeholder="Name" required></td>
+                <td><input type="email" id="reach-out-form-email-feild" placeholder="Email" required></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input id="reach-out-form-phone-feild" type="tel" placeholder="Phone Number" required></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <textarea id="reach-out-form-textarea-feild" rows="8" placeholder="Comment" spellcheck="true"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" >
+                    <input type="submit" id="reach-out-form-submit-button" value="SEND" disabled style="cursor: pointer;">
+                </td>
+            </tr>
+        </table>
+    </form>
+</section>
+
+
+<section id="follow">
+    <h1>Follow Us on Instagram</h1>
+    <div class="insta-boxes">
+        <i class="ri-arrow-left-line"></i>
+        
+        <ul class="slide">
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/c4/de/2f/c4de2f30bef688a8ad5b3bdfadbf670e.jpg" alt="" onclick="window.open('https://www.Instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/dd/1a/2e/dd1a2e0a11e966c7e8fbf29a17055228.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/99/06/d7/9906d77f672a04ca7e0f6626cb3ae23d.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/22/49/a0/2249a03eecabc4e7deee157700069313.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box"></li>
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        </ul>
+        <i class="ri-arrow-right-line"></i>
+    </div>
+</section>
+<section id="footer">
+    <div class="footer-one">
+
+    <div class="quick-links">
+        <h2>Quick Links</h2>
+        <ul >
+            <li onclick="openPagefaq()" style="cursor: pointer;">FAQs</li>
+            <li onclick="openPageProducts()" style="cursor: pointer;">All Collections</li>
+            <li style="cursor: pointer;">Privacy Policy</li>
+            <li style="cursor: pointer;">Returns & Refund Policy</li>
+            <li style="cursor: pointer;">Search</li>
+        </ul>
+    </div>
+    <div class="aboutus">
+        <h2>About us</h2>
+        <p>Share contact information, store details, and brand content with your customers.</p>
+    </div>
+    <div class="logo">
+        <h1>SHOP</h1>
+    </div>
+</div>
+    <div class="Subscribe-icons">
+        <div class="mails">
+        <h2>Subscribe to our emails</h2>
+        <div id="footer-mail" class="mail">
+        <input id="email" type="email" name="contact[email]" class="field__input" value="" aria-required="true" autocorrect="off" autocapitalize="off" autocomplete="email" placeholder="Email" required="">
+        <button type="submit" class="submitbutton" name="commit" style="cursor: pointer;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+              </svg>
+        </button>
+        </div>
+    </div>
+    <div id="footer-socials" class="socials">
+        <a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-fill"></i></a> 
+        <a href="https://www.twitter.com"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.facebook.com"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+        <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+    </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>'

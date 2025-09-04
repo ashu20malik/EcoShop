@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shpp.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet">
+    <script src="script.js" defer></script>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <title>Document</title>
+    <style>#parallax-section {
+        position: relative;
+        height: 50vh; /* Full height of the viewport */
+        overflow: hidden; /* Hide overflow */
+    }
+    
+    .parallax-background {
+        background-image: url('https://shine-minimal-theme.myshopify.com/cdn/shop/files/2.png?v=1664558874&width=3000'); /* Replace with your image path */
+        height: 100%; /* Full height */
+        width: 100%; /* Full width */
+        background-attachment: fixed; /* Fixes the background image */
+        background-position: center; /* Center the background image */
+        background-repeat: no-repeat; /* Prevent repeating of the image */
+        background-size: cover; /* Cover the whole section */
+        position: absolute; /* Position it absolutely */
+        top: 0; /* Align to top */
+        left: 0; /* Align to left */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    </style>
+    <script>document.addEventListener("DOMContentLoaded", function () {
+        // Get necessary DOM elements
+        const decreaseBtns = document.querySelectorAll(".decrease-btn");
+        const increaseBtns = document.querySelectorAll(".increase-btn");
+        const quantityInputs = document.querySelectorAll(".quantity-input");
+        const totalElements = document.querySelectorAll(".cart-total");
+        const pricePerItem = 20.00; // Set the price per item (as shown in the image: €20.00)
+    
+        // Function to update total based on quantity
+        function updateTotal(index) {
+            const quantity = parseInt(quantityInputs[index].value);
+            const newTotal = (quantity * pricePerItem).toFixed(2);
+            totalElements[index].innerText = €${newTotal};
+        }
+    
+        // Decrease quantity button
+        decreaseBtns.forEach((btn, index) => {
+            btn.addEventListener("click", function () {
+                let quantity = parseInt(quantityInputs[index].value);
+                if (quantity > 1) {
+                    quantity--;
+                    quantityInputs[index].value = quantity;
+                    updateTotal(index);
+                }
+            });
+        });
+    
+        // Increase quantity button
+        increaseBtns.forEach((btn, index) => {
+            btn.addEventListener("click", function () {
+                let quantity = parseInt(quantityInputs[index].value);
+                quantity++;
+                quantityInputs[index].value = quantity;
+                updateTotal(index);
+            });
+        });
+    
+        // Handle manual input for quantity
+        quantityInputs.forEach((input, index) => {
+            input.addEventListener("change", function () {
+                if (input.value < 1) {
+                    input.value = 1; // Ensure quantity is at least 1
+                }
+                updateTotal(index);
+            });
+        });
+    });
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+</head>
+<body>
+    <div class="slider" style="
+    --width: 100px;
+    --height: 28px;
+    --quantity: 10;
+">
+    <div class="list">
+        <div class="item" style="--position: 1;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 2;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 3;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 4;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 5;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 6;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 7;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 8;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 9;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 10;font-size: 20px;">free shipping at $50</div>
+    </div>
+</div>
+<header id="head">
+    <!---<a href="#"><i class="bi bi-search-heart"></i>></a>-->
+    <a href="#" class="sign"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search-heart" viewBox="0 0 16 16">
+        <path d="M6.5 4.482c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.69 0-5.018"/>
+        <path d="M13 6.5a6.47 6.47 0 0 1-1.258 3.844q.06.044.115.098l3.85 3.85a1 1 0 0 1-1.414 1.415l-3.85-3.85a1 1 0 0 1-.1-.115h.002A6.5 6.5 0 1 1 13 6.5M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11"/>
+    </svg></a>
+    <a href="#" class="logo"><h1>Shop</h1></a>
+    <div class="socials" style="a{cursor: pointer; }">
+        <a href="https://www.instagram.com"><i class="ri-instagram-fill"></i></a>
+        <a href="https://www.instagram.com"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.instagram.com"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+        <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+    </div>
+</header>
+<nav id="desktop-nav">
+<ul>
+    <li><a href="shp.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li class="drop-down-menu-nav-shop-main"><a href="#">SHOP <i class="ri-arrow-down-s-line"></i></a>
+        <ul class="drop-down-menu-nav-shop" style="a{
+            cursor: pointer;
+        }">
+            <li><a href="skincare.html">SKINCARE</a></li>
+            <LI><a href="apparel.html">APPAREAL</a></LI>
+            <LI><a href="accer.html">ACCESSORIES</a></LI>
+            <LI><a href="bestseller.html">BESTSELLER</a></LI>
+            <LI><a href="allcollections.html">ALL COLLECTIONS</a></LI>
+        </ul>
+    </li>
+    <li><a href="gallery.html">GALLERY</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+
+</ul>
+
+</nav>
+<section class="cart-section">
+    <h1 class="cart-title">Your Cart</h1>
+    
+    <table class="cart-table">
+        <thead>
+            <tr class="cart-head">
+                <td class="cart-product-header">PRODUCT</td>
+                <td class="cart-total-header">TOTAL</td>
+                
+            </tr>
+        </thead>
+        <tbody id="cartItems">
+            <!-- Items will be dynamically inserted here -->
+        </tbody>
+    </table>
+    
+    <section class="cart-footer-section">
+        <div class="cart-left">
+            <label for="order-instructions" class="instructions-label">Order special instructions</label>
+            <textarea id="order-instructions" name="order-instructions" class="instructions-textarea" placeholder="Add any special instructions..."></textarea>
+        </div>
+        <div class="cart-right">
+            <div class="estimated-total">
+                <p class="total-title">Estimated total</p>
+                <p class="total-price">€0.00</p>
+                <p class="total-note">Tax included and shipping and discounts calculated at checkout</p>
+            </div>
+            <button class="checkout-btn" onclick="openCheckOutPage()">Check out</button>
+        </div>
+    </section>
+
+    <div class="cart-footer">
+        <a href="#" class="continue-shopping" onclick="openPageProducts()" style="color: black; text-decoration: underline;">Continue shopping</a>
+    </div>
+</section>
+
+<script>
+function addToCart(name, price, imageUrl) {
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const item = { name, price, image: imageUrl, quantity: 1 };
+    cart.push(item);
+    localStorage.setItem('cart', JSON.stringify(cart));
+    alert(name + " has been added to your cart!");
+}
+
+function loadCart() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const cartItemsContainer = document.getElementById('cartItems');
+    const totalPriceElement = document.querySelector('.total-price');
+    let totalAmount = 0;
+
+    cartItemsContainer.innerHTML = '';
+
+    if (cart.length === 0) {
+        cartItemsContainer.innerHTML = '<tr><td colspan="4">Your cart is empty.</td></tr>';
+        totalPriceElement.innerText = '€0.00';
+    } else {
+        cart.forEach((item, index) => {
+            item.quantity = item.quantity || 1;
+            const itemTotal = item.price * item.quantity;
+            totalAmount += itemTotal;
+
+            const row = document.createElement('tr');
+            row.classList.add('cart-item');
+            row.innerHTML = `
+                <td class="cart-product">
+                    <img src="${item.image}" alt="${item.name}" class="cart-product-image">
+                    <div class="cart-product-details">
+                        <h2 class="cart-product-name">${item.name}</h2>
+                        <p class="cart-product-price">€${item.price.toFixed(2)}</p>
+                    </div>
+                </td>
+                <td class="cart-quantity">
+                    <button class="quantity-btn decrease-btn" onclick="updateQuantity(${index}, -1)">-</button>
+                    <input type="number" value="${item.quantity}" class="quantity-input" min="1" onchange="changeQuantity(${index}, this.value)">
+                    <button class="quantity-btn increase-btn" onclick="updateQuantity(${index}, 1)">+</button>
+                </td>
+                <td class="cart-total">€${itemTotal.toFixed(2)}</td>
+                <td class="cart-action">
+                    <button class="remove-btn" onclick="removeItem(${index})">Remove</button>
+                </td>
+            `;
+            cartItemsContainer.appendChild(row);
+        });
+        
+        totalPriceElement.innerText = €${totalAmount.toFixed(2)};
+    }
+}
+
+function updateQuantity(index, change) {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    if (cart[index]) {
+        cart[index].quantity = Math.max(1, cart[index].quantity + change);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        loadCart();
+    }
+}
+
+function changeQuantity(index, value) {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    if (cart[index]) {
+        cart[index].quantity = Math.max(1, parseInt(value, 10) || 1);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        loadCart();
+    }
+}
+
+function removeItem(index) {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    if (cart[index]) {
+        cart.splice(index, 1); // Remove the item at the specified index
+        localStorage.setItem('cart', JSON.stringify(cart));
+        loadCart(); // Reload the cart to update the display and total
+    }
+}
+
+function openCheckOutPage() {
+    alert("Checkout functionality goes here.");
+}
+
+function openPageProducts() {
+    alert("Redirecting to the products page...");
+}
+
+window.onload = loadCart;
+</script>
+
+
+
+
+
+
+<section id="follow">
+    <h1>Follow Us on Instagram</h1>
+    <div class="insta-boxes">
+        <i class="ri-arrow-left-line"></i>
+        
+        <ul class="slide">
+            <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/c4/de/2f/c4de2f30bef688a8ad5b3bdfadbf670e.jpg" alt="">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/dd/1a/2e/dd1a2e0a11e966c7e8fbf29a17055228.jpg" alt="">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/99/06/d7/9906d77f672a04ca7e0f6626cb3ae23d.jpg" alt="">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/22/49/a0/2249a03eecabc4e7deee157700069313.jpg" alt="">
+        </li>
+        <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="">
+        </li>
+        </ul>
+        <i class="ri-arrow-right-line"></i>
+    </div>
+</section>
+
+<section id="footer">
+    <div class="footer-one">
+
+    <div class="quick-links">
+        <h2>Quick Links</h2>
+        <ul >
+            <li onclick="openPagefaq()" style="cursor: pointer;">FAQs</li>
+            <li onclick="openPageProducts()" style="cursor: pointer;">All Collections</li>
+            <li style="cursor: pointer;">Privacy Policy</li>
+            <li style="cursor: pointer;">Returns & Refund Policy</li>
+            <li style="cursor: pointer;">Search</li>
+        </ul>
+    </div>
+    <div class="aboutus">
+        <h2>About us</h2>
+        <p>Share contact information, store details, and brand content with your customers.</p>
+    </div>
+    <div class="logo">
+        <h1>SHOP</h1>
+    </div>
+</div>
+    <div class="Subscribe-icons">
+        <div class="mails">
+        <h2>Subscribe to our emails</h2>
+        <div id="footer-mail" class="mail">
+        <input id="email" type="email" name="contact[email]" class="field__input" value="" aria-required="true" autocorrect="off" autocapitalize="off" autocomplete="email" placeholder="Email" required="">
+        <button type="submit" class="submitbutton" name="commit" style="cursor: pointer;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+              </svg>
+        </button>
+        </div>
+    </div>
+    <div id="footer-socials" class="socials">
+        <a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-fill"></i></a> 
+        <a href="https://www.twitter.com"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.facebook.com"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+        <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+    </div>
+
+    </div>
+
+</section>
+</body>
+</html>

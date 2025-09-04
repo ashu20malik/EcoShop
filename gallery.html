@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shpp.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet">
+    <script src="script.js" defer></script>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+        <style>
+            /* Grid gallery styles */
+        
+
+        /* Slider styles */
+        .slider {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .slider img {
+            max-width: 80%;
+            max-height: 80%;
+        }
+
+        .close, .prev, .next {
+            color: white;
+            font-size: 30px;
+            position: absolute;
+            top: 50%;
+            cursor: pointer;
+            transform: translateY(-50%);
+        }
+
+        .close {
+            top: 10px;
+            right: 20px;
+            font-size: 40px;
+        }
+
+        .prev {
+            left: 10%;
+        }
+
+        .next {
+            right: 10%;
+        }
+        </style>
+</head>
+<body>
+    <!--<div class="slider" style="
+    --width: 100px;
+    --height: 28px;
+    --quantity: 10;
+">
+    <div class="list">
+        <div class="item" style="--position: 1;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 2;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 3;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 4;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 5;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 6;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 7;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 8;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 9;font-size: 20px;">free shipping at $50</div>
+        <div class="item" style="--position: 10;font-size: 20px;">free shipping at $50</div>
+    </div>
+</div>-->
+<header id="head">
+    <!---<a href="#"><i class="bi bi-search-heart"></i>></a>-->
+    <a href="#" class="sign"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search-heart" viewBox="0 0 16 16">
+        <path d="M6.5 4.482c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.69 0-5.018"/>
+        <path d="M13 6.5a6.47 6.47 0 0 1-1.258 3.844q.06.044.115.098l3.85 3.85a1 1 0 0 1-1.414 1.415l-3.85-3.85a1 1 0 0 1-.1-.115h.002A6.5 6.5 0 1 1 13 6.5M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11"/>
+    </svg></a>
+    <a href="#" class="logo"><h1>Shop</h1></a>
+    <div class="socials" style="a{cursor: pointer; }">
+        <a href="https://www.instagram.com"><i class="ri-instagram-fill"></i></a>
+        <a href="https://www.instagram.com"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.instagram.com"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+        <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+    </div>
+</header>
+<nav id="desktop-nav">
+<ul>
+    <li><a href="shp.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li class="drop-down-menu-nav-shop-main"><a href="#">SHOP <i class="ri-arrow-down-s-line"></i></a>
+        <ul class="drop-down-menu-nav-shop" style="a{
+            cursor: pointer;
+        }">
+            <li><a href="skincare.html">SKINCARE</a></li>
+            <LI><a href="apparel.html">APPAREAL</a></LI>
+            <LI><a href="accer.html">ACCESSORIES</a></LI>
+            <LI><a href="bestseller.html">BESTSELLER</a></LI>
+            <LI><a href="allcollections.html">ALL COLLECTIONS</a></LI>
+        </ul>
+    </li>
+    <li><a href="gallery.html">GALLERY</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+
+</ul>
+
+</nav>
+<main>
+<section id="gallery-title">
+    <h1>Collections & Client Stories</h1>
+    <p>Dive into our exclusive collections, where each piece tells a unique story of craftsmanship and style. Our latest photoshoot captures the essence of our brand, blending contemporary design with timeless elegance. Explore the intricate details and superior quality that set our collections apart, and imagine yourself in these exquisite creations. From casual chic to sophisticated evening wear, our range caters to every occasion and style preference. Let our collection inspire your next fashion statement.</p>
+</section>
+<section id="gallery-section">
+    <div class="grid-gallery">
+    <img src="https://i.pinimg.com/474x/04/78/d7/0478d7bd3cd50729354c40440e08941a.jpg" alt="" onclick="openSlider(0)">
+    <img src="https://i.pinimg.com/474x/a6/b9/f8/a6b9f8cd1e5e237d549b7bc2dcec7807.jpg" alt="" onclick="openSlider(1)">
+    <img src="https://i.pinimg.com/474x/47/02/ba/4702ba067631a9363ba13af248ca9a5e.jpg" alt="" onclick="openSlider(2)">
+    <img src="https://i.pinimg.com/474x/dd/ed/5c/dded5cb376a7a60e661b370473e99f3a.jpg" alt="" onclick="openSlider(3)">
+    <img src="https://i.pinimg.com/474x/df/3f/90/df3f903948eb88d01664a6152587f24d.jpg" alt="" onclick="openSlider(4)">
+    <img src="https://i.pinimg.com/474x/e0/75/0e/e0750ee6f74ebedf0ec573aecb690b7b.jpg" alt="" onclick="openSlider(5)">
+    <img src="https://i.pinimg.com/474x/ed/36/00/ed36002825a5e333627d576c49a9407e.jpg" alt="" onclick="openSlider(6)">
+    <img src="https://i.pinimg.com/474x/f1/8d/01/f18d0161687799a9c549721ac00e12ce.jpg" alt="" onclick="openSlider(7)">
+</div>
+<div class="gallery-btns">
+    <button class="btn1" onclick="openPageProducts()">
+      SHOP NOW  
+    </button>
+    <button class="btn2" onclick="openPageContacts()">
+        CONTACT US
+      </button>
+</div>
+</section>
+<!-- Slider Section -->
+
+<div class="slider" id="slider">
+    <span class="close" onclick="closeSlider()">&times;</span>
+    <span class="prev" onclick="changeSlide(-1)">&#10094;</span>
+    <span class="next" onclick="changeSlide(1)">&#10095;</span>
+    <img id="sliderImage" alt="Slider Image">
+</div>
+<section id="follow">
+    <h1>Follow Us on Instagram</h1>
+    <div class="insta-boxes">
+        <i class="ri-arrow-left-line"></i>
+        
+        <ul class="slide">
+            <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/c4/de/2f/c4de2f30bef688a8ad5b3bdfadbf670e.jpg" alt="" onclick="window.open('https://www.Instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/dd/1a/2e/dd1a2e0a11e966c7e8fbf29a17055228.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/99/06/d7/9906d77f672a04ca7e0f6626cb3ae23d.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/22/49/a0/2249a03eecabc4e7deee157700069313.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        </ul>
+        <i class="ri-arrow-right-line"></i>
+    </div>
+</section>
+<section id="footer">
+    <div class="footer-one">
+
+    <div class="quick-links">
+        <h2>Quick Links</h2>
+        <ul >
+            <li onclick="openPagefaq()" style="cursor: pointer;">FAQs</li>
+            <li onclick="openPageProducts()" style="cursor: pointer;">All Collections</li>
+            <li style="cursor: pointer;">Privacy Policy</li>
+            <li style="cursor: pointer;">Returns & Refund Policy</li>
+            <li style="cursor: pointer;">Search</li>
+        </ul>
+    </div>
+    <div class="aboutus">
+        <h2>About us</h2>
+        <p>Share contact information, store details, and brand content with your customers.</p>
+    </div>
+    <div class="logo">
+        <h1>SHOP</h1>
+    </div>
+</div>
+    <div class="Subscribe-icons">
+        <div class="mails">
+        <h2>Subscribe to our emails</h2>
+        <div id="footer-mail" class="mail">
+        <input id="email" type="email" name="contact[email]" class="field__input" value="" aria-required="true" autocorrect="off" autocapitalize="off" autocomplete="email" placeholder="Email" required="">
+        <button type="submit" class="submitbutton" name="commit" style="cursor: pointer;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+              </svg>
+        </button>
+        </div>
+    </div>
+    <div id="footer-socials" class="socials">
+        <a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-fill"></i></a> 
+        <a href="https://www.twitter.com"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.facebook.com"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+        <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+    </div>
+
+    </div>
+
+</section>
+<script>
+    // Array of images for the slider
+    const images = [
+        'https://i.pinimg.com/474x/04/78/d7/0478d7bd3cd50729354c40440e08941a.jpg',
+        'https://i.pinimg.com/474x/a6/b9/f8/a6b9f8cd1e5e237d549b7bc2dcec7807.jpg',
+        'https://i.pinimg.com/474x/47/02/ba/4702ba067631a9363ba13af248ca9a5e.jpg',
+        'https://i.pinimg.com/474x/dd/ed/5c/dded5cb376a7a60e661b370473e99f3a.jpg',
+        'https://i.pinimg.com/474x/df/3f/90/df3f903948eb88d01664a6152587f24d.jpg',
+        'https://i.pinimg.com/474x/e0/75/0e/e0750ee6f74ebedf0ec573aecb690b7b.jpg',
+        'https://i.pinimg.com/474x/ed/36/00/ed36002825a5e333627d576c49a9407e.jpg',
+        'https://i.pinimg.com/474x/f1/8d/01/f18d0161687799a9c549721ac00e12ce.jpg'
+    ];
+    let currentSlide = 0;
+
+    // Function to open the slider with the clicked image
+    function openSlider(index) {
+        document.getElementById('slider').style.display = 'flex';
+        document.getElementById('sliderImage').src = images[index];
+        currentSlide = index;
+    }
+
+    // Function to close the slider
+    function closeSlider() {
+        document.getElementById('slider').style.display = 'none';
+    }
+
+    // Function to change the slide
+    function changeSlide(direction) {
+        currentSlide += direction;
+        if (currentSlide < 0) {
+            currentSlide = images.length - 1;
+        }
+        if (currentSlide >= images.length) {
+            currentSlide = 0;
+        }
+        document.getElementById('sliderImage').src = images[currentSlide];
+    }
+</script>
+
+</body>
+</html>

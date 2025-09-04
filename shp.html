@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shpp.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet">
+    
+    <script src="script.js" defer></script>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+    <style>#parallax-section {
+        position: relative;
+        height: 50vh; /* Full height of the viewport */
+        overflow: hidden; /* Hide overflow */
+    }
+    
+    .parallax-background {
+        background-image: url('https://shine-minimal-theme.myshopify.com/cdn/shop/files/2.png?v=1664558874&width=3000'); /* Replace with your image path */
+        height: 100%; /* Full height */
+        width: 100%; /* Full width */
+        background-attachment: fixed; /* Fixes the background image */
+        background-position: center; /* Center the background image */
+        background-repeat: no-repeat; /* Prevent repeating of the image */
+        background-size: cover; /* Cover the whole section */
+        position: absolute; /* Position it absolutely */
+        top: 0; /* Align to top */
+        left: 0; /* Align to left */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    </style>
+</head>
+<body>
+<header id="head">
+        <!---<a href="#"><i class="bi bi-search-heart"></i>></a>-->
+        <a href="#" class="sign"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search-heart" viewBox="0 0 16 16">
+            <path d="M6.5 4.482c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.69 0-5.018"/>
+            <path d="M13 6.5a6.47 6.47 0 0 1-1.258 3.844q.06.044.115.098l3.85 3.85a1 1 0 0 1-1.414 1.415l-3.85-3.85a1 1 0 0 1-.1-.115h.002A6.5 6.5 0 1 1 13 6.5M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11"/>
+        </svg></a>
+        <a href="#" class="logo"><h1>EcoShop</h1></a>
+        <div class="socials" style="a{cursor: pointer; }">
+            <a href="https://www.instagram.com"><i class="ri-instagram-fill"></i></a>
+            <a href="https://www.instagram.com"><i class="ri-twitter-fill"></i></a>
+            <a href="https://www.instagram.com"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+            <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+        </div>
+</header>
+<nav id="desktop-nav">
+    <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li class="drop-down-menu-nav-shop-main"><a href="#">SHOP <i class="ri-arrow-down-s-line"></i></a>
+            <ul class="drop-down-menu-nav-shop" style="a{
+                cursor: pointer;
+            }">
+                <li><a href="skincare.html">SKINCARE</a></li>
+                <LI><a href="apparel.html">APPAREAL</a></LI>
+                <LI><a href="accer.html">ACCESSORIES</a></LI>
+                <LI><a href="bestseller.html">BESTSELLER</a></LI>
+                <LI><a href="allcollections.html">ALL COLLECTIONS</a></LI>
+            </ul>
+        </li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+
+    </ul>
+
+    </nav>
+    
+    <section id="skincare" onclick="openPageSkincare()" style="cursor: pointer;">
+        <div class="skin-photos"><img class="smallimg" src="https://i.pinimg.com/474x/84/79/76/847976df4c62a03e7902375dccccc45a.jpg" alt="img1">
+        <img class="bigimg" src="https://i.pinimg.com/474x/4f/b2/e5/4fb2e598aebb42a075e63f9d2cb6fcad.jpg" alt=""></div>
+        <div class="skin-text"><h3>New in Store</h3>
+        <p>SKINCARE<br>COLLECTION</p>
+        <button class="shopbtn">SHOP NOW</button></div>  
+    </section>
+    
+    
+    <section id="items">
+        <div class="item-box" onclick="openproductpage()">
+            <div class="item-box-img-container"><img src="https://i.pinimg.com/474x/d1/7d/74/d17d74780089edc418684aaf7d48c9e0.jpg" alt="item1"></div>
+            <p class="item-name">Jacket</p>
+            <p class="price">20.00 EUR</p>
+            <Button onclick="addToCart('jacket', 20,'https://i.pinimg.com/474x/d1/7d/74/d17d74780089edc418684aaf7d48c9e0.jpg')"><p>Add cart</p></Button>
+        </div>
+        <div class="item-box" onclick="openproductpage()">
+            <div class="item-box-img-container"><img src="https://i.pinimg.com/474x/df/51/63/df51636fcb8e4329559c174c5b0f6412.jpg" alt="item1"></div>
+            <p class="item-name">Crocs</p>
+            <p class="price">20.00 EUR</p>
+            <Button onclick="addToCart('crocs', 20,'https://i.pinimg.com/474x/df/51/63/df51636fcb8e4329559c174c5b0f6412.jpg')"><p>Add cart</p></Button>
+        </div>
+        <div class="item-box" onclick="openproductpage()">
+            <div class="item-box-img-container"><img src="https://i.pinimg.com/474x/f0/2a/c1/f02ac169ae2e901870074e7cf6acb285.jpg" alt="item1"></div>
+            <p class="item-name">Pendants</p>
+            <p class="price">20.00 EUR</p>
+            <Button onclick="addToCart('pendant', 20,'https://i.pinimg.com/474x/f0/2a/c1/f02ac169ae2e901870074e7cf6acb285.jpg')"><p>Add cart</p></Button>
+        </div>
+        <div class="item-box" onclick="openproductpage()">
+            <div class="item-box-img-container"><img src="https://i.pinimg.com/474x/03/1c/9c/031c9c1c275887d61fe2fe1c024e483d.jpg" alt="item1"></div>
+            <p class="item-name">Bottle</p>
+            <p class="price">20.00 EUR</p>
+            <Button onclick="addToCart('bottle', 20,'https://i.pinimg.com/474x/03/1c/9c/031c9c1c275887d61fe2fe1c024e483d.jpg')"><p>Add cart</p></Button>
+        </div>
+    </section>
+    <script>
+        function addToCart(name, price) {
+            // Retrieve existing cart from localStorage, or initialize a new array
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            
+            // Create item object and add it to the cart
+            const item = { name, price };
+            cart.push(item);
+            
+            // Save the updated cart back to localStorage
+            localStorage.setItem('cart', JSON.stringify(cart));
+            
+            alert(name + " has been added to your cart!");
+        }
+        </script>
+        
+    <section id="features">
+        <div class="feature-box">
+            <img src="https://shine-minimal-theme.myshopify.com/cdn/shop/files/3_c94468d8-10d6-4b9b-abbf-a6cbe2bec2cc.png?v=1664553477&width=500" alt="item1">
+            <p class="feature-name">Free Shipping</p>
+            <p class="about">Pair eco-conscious delivery with your chosen product, collection, or order. Enjoy details on sustainability, packaging style, and a seamless shipping experience—available at no extra cost.</p>
+            
+        </div>
+        <div class="feature-box">
+            <img src="https://shine-minimal-theme.myshopify.com/cdn/shop/files/9_a52776c4-0405-4951-b9c6-0a545074ea80.png?v=1664553477&width=500" alt="item1">
+            <p class="feature-name">Eco Friendly</p>
+            <p class="about">Pair sustainable quality with your chosen product, collection, or lifestyle. Discover details on eco-friendly materials, ethical production, or read a customer review.</p>
+            
+        </div>
+        <div class="feature-box">
+            <img src="https://shine-minimal-theme.myshopify.com/cdn/shop/files/4_c0353e24-8d28-4182-89d4-6c4aeaebcb42.png?v=1664553477&width=500" alt="item1">
+            <p class="feature-name">Best Customer Service</p>
+            <p class="about">air top-notch support with your chosen product, collection, or service inquiry. Find help on order tracking, returns, or explore our customer reviews.</p>
+            
+        </div>   
+    </section>
+    <section id="welcome" onclick="openPageAbout()">  
+            <div class="welcome-text"><h3>Welcome</h3>
+            <p>Explore our eco-friendly products, crafted with care for both you and the planet. Make mindful choices with every purchase and join us in creating a greener future.
+
+            </p>
+            <button class="welcomebtn" style="cursor: pointer;">OUR MISSION</button></div>
+            <div class="welcome-photos"><img src="https://shine-minimal-theme.myshopify.com/cdn/shop/files/Copy_of_Shine_Minimal_Theme_-_Shopify_Banners.png?v=1676456025&width=1500" alt="img1">
+            </div>
+    </section>
+    <section id="parallax-section" class="parallax-effect">
+        <div class="parallax-background" style="display: flex; flex-direction: column; gap: 4px;"><h1 style="color: white; font-size: 60px; font-weight: lighter;">On Sale</h1><button class="shopbtn" onclick="openPageProducts()" style="background-color: transparent; color: white; border-color: white; cursor: pointer;">SHOP NOW</button></div> </div>
+    </section>
+    <section id="options" >
+            <div class="option-box" >
+                <img src="https://i.pinimg.com/474x/c0/ab/58/c0ab580219f7f8c4eb9db03d624855bd.jpg" alt="item1">
+                <p class="option-name">SKINCARE</p>
+                <p class="about">Discover the purest skincare solutions made with organic ingredients. Nourish your skin naturally with products that are kind to you and the environment.</p>
+                <Button onclick="openPageSkincare()" style="cursor: pointer;"><p>SHOP NOW
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                      </svg></p></Button>
+            </div>
+            <div class="option-box" >
+                <img src="https://i.pinimg.com/474x/8a/0c/f7/8a0cf73bb85132ed791b635071ebe74d.jpg" alt="item1">
+                <p class="option-name">APPAREAL</p>
+                <p class="about">Explore our collection of eco-friendly clothing made with sustainable materials.  Fashion that feels good and does good—because every choice matters.</p>
+                <Button onclick="openPageAppareal()" style="cursor: pointer;"><p>SHOP NOW
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                      </svg></p></Button>
+            </div>
+            <div class="option-box" >
+                <img src="https://i.pinimg.com/474x/cd/af/69/cdaf69f55795276d13e026a66f5e291c.jpg" alt="item1">
+                <p class="option-name">ACCESSORIES</p>
+                <p class="about">Handcrafted with care, our sustainable collection adds a touch of elegance while staying kind to the planet. Elevate your style naturally.
+
+                </p>
+                <Button onclick="openPageAccer()" style="cursor: pointer;"><p>SHOP NOW 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                  </svg></p></Button>
+            </div>    
+    </section>
+    <section id="newsletter">
+        <p class="news">Subscribe to our newsletter!</p>
+        <p>Be the first to know about new collections and exclusive offers.</p>
+       <div class="mail"> 
+        <input id="email" type="email" name="contact[email]" class="field__input" aria-required="true" 
+        autocorrect="off" autocapitalize="off" autocomplete="email" placeholder="Email" required 
+        oninput="validateEmail()">
+        <button id="submit-button" type="submit" class="submitbutton" name="commit" 
+        onclick="showThankYouMessage(event)" disabled style="cursor: pointer;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                  </svg>
+            </button>
+        </div>  
+        <div id="thank-you-message" style="display:none;">
+            <p>Thank you for submitting your email!</p>
+          </div>
+    </section>
+    <section id="bestseller" onclick="openPageBestseller()" style="cursor: pointer;">
+            <div class="sell-text"><h3>Bestsellers</h3>
+            <p>LET'S SHINE <br> THIS SEASON</p>
+            <div class="btn-pic"><img src="https://i.pinimg.com/474x/4c/5a/78/4c5a788cd9a9250adc8a7a6c98cd80a3.jpg" alt=""><button class="sellbtn">SHOP NOW</button></div>
+            </div>
+            <div class="sell-photos"><img class="sellsmallimg" src="https://i.pinimg.com/474x/20/3f/33/203f33c6dd2533c98306a68676aedb31.jpg" alt="img1">
+            <img class="sellbigimg" src="https://i.pinimg.com/474x/cd/60/74/cd60743a56557ef5e4e23da8512e76e5.jpg" alt=""></div> 
+    </section>
+    <section id="testimonials">
+        <h1>Testimonials</h1>
+        
+            <div class="test-boxes">
+                <div class="option-box">
+                    <img src="https://i.pinimg.com/474x/d2/63/0f/d2630f8a4f9d7d3e26f84fc5a0398e72.jpg" alt="item1">
+                    <p class="about">"I absolutely love shopping on this website! It's my go-to for all things organic and eco-friendly. From the vast selection of sustainable products to the easy-to-navigate website, everything is designed with care for both the planet and the customer. </p>
+                    <p class="option-name">Client name</p>
+                    
+                </div>
+                <div class="option-box">
+                    <img src="https://i.pinimg.com/474x/d2/0b/06/d20b06e6dec465bb7b97eba4923f7e2b.jpg" alt="item1">
+                    <p class="about">I can shop with confidence knowing that I'm supporting a brand that values sustainability as much as I do. The products are high-quality and eco-conscious – perfect for anyone looking to make a positive impact while enjoying beautiful, organic items!"</p>
+                    <p class="option-name">Client name</p>
+                    
+                </div>
+                <div class="option-box">
+                    <img src="https://i.pinimg.com/474x/d0/73/cf/d073cf739664407db6252af72c905638.jpg" alt="item1">
+                    <p class="about">I can shop with confidence knowing that I'm supporting a brand that values sustainability as much as I do. The products are high-quality and eco-conscious – perfect for anyone looking to make a positive impact while enjoying beautiful, organic items!"</p>
+                    <p class="option-name">Client name</p>
+                    </div>
+            </div>
+    </section>
+    <div id="video-best">
+         
+            <video autoplay="" muted="" loop="" playsinline="" class="myvideo">
+                <source src="https://cdn.shopify.com/videos/c/o/v/35b4d3ad99524a429d5caea0d76e3e27.mov" type="video/mp4">
+            </video> 
+                
+        
+        <div class="video-text">
+            <h1>Shop our Bestsellers</h1>
+            <p>Give customers details about the banner video(s) or content on the template.</p>
+            <button class="shopbtn" onclick="openPageBestseller()" style="cursor: pointer;">SHOP NOW</button>
+        </div>
+    </div>
+    <section id="follow">
+        <h1>Follow Us on Instagram</h1>
+        <div class="insta-boxes">
+            <i class="ri-arrow-left-line"></i>
+            
+            <ul class="slide">
+                <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+            </li>
+            <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/c4/de/2f/c4de2f30bef688a8ad5b3bdfadbf670e.jpg" alt="" onclick="window.open('https://www.Instagram.com', '_blank')">
+            </li><li class="insta-box">
+            <img src="https://i.pinimg.com/474x/dd/1a/2e/dd1a2e0a11e966c7e8fbf29a17055228.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+            </li><li class="insta-box">
+            <img src="https://i.pinimg.com/474x/99/06/d7/9906d77f672a04ca7e0f6626cb3ae23d.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+            </li><li class="insta-box">
+            <img src="https://i.pinimg.com/474x/22/49/a0/2249a03eecabc4e7deee157700069313.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+            </li>
+            <li class="insta-box">
+                <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+            </li>
+            <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+            </li>
+            </ul>
+            <i class="ri-arrow-right-line"></i>
+        </div>
+    </section>
+    <section id="footer">
+        <div class="footer-one">
+
+        <div class="quick-links">
+            <h2>Quick Links</h2>
+            <ul >
+                <li onclick="openPagefaq()" style="cursor: pointer;">FAQs</li>
+                <li onclick="openPageProducts()" style="cursor: pointer;">All Collections</li>
+                <li style="cursor: pointer;">Privacy Policy</li>
+                <li style="cursor: pointer;">Returns & Refund Policy</li>
+                <li style="cursor: pointer;">Search</li>
+            </ul>
+        </div>
+        <div class="aboutus">
+            <h2>About us</h2>
+            <p>Share contact information, store details, and brand content with your customers.</p>
+        </div>
+        <div class="logo">
+            <h1>SHOP</h1>
+        </div>
+    </div>
+        <div class="Subscribe-icons">
+            <div class="mails">
+            <h2>Subscribe to our emails</h2>
+            <div id="footer-mail" class="mail" >
+            <input id="email" border= type="email" name="contact[email]" class="field__input" value="" aria-required="true" autocorrect="off" autocapitalize="off" autocomplete="email" placeholder="Email" required="">
+            <button type="submit" class="submitbutton" name="commit" style="cursor: pointer;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                  </svg>
+            </button>
+            </div>
+        </div>
+        <div id="footer-socials" class="socials">
+            <a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-fill"></i></a> 
+            <a href="https://www.twitter.com"><i class="ri-twitter-fill"></i></a>
+            <a href="https://www.facebook.com"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+            <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+        </div>
+
+        </div>
+
+    </section>
+</body>
+</html>

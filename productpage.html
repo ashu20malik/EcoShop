@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet">
+    
+    <script src="script.js" defer></script>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <link rel="stylesheet" href="shpp.css">
+    <title>Document</title>
+    <style>
+
+        /* Section Styling */
+        .related-section {
+            margin-top: 40px;
+        }
+        
+        .related-section h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Recommended Products Styling */
+        .recommended-products {
+            display: flex;
+            gap: 20px;
+        }
+
+        .product {
+            
+            text-align: left;
+        }
+
+        .product img {
+            height: 300px;
+            width: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product-name {
+            font-size: 18px;
+            font-weight: 500;
+            margin: 10px 0 5px;
+        }
+
+        .product-price {
+            font-size: 16px;
+            color: #555;
+        }
+    
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+        .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 10px;
+        }
+        .description {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .tax {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .quantity {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+        }
+        .quantity-controls button {
+            width: 30px;
+            height: 30px;
+            font-size: 18px;
+            line-height: 1;
+            text-align: center;
+            background: none;
+            border: 1px solid #ddd;
+            cursor: pointer;
+        }
+        .quantity-controls input {
+            width: 40px;
+            text-align: center;
+            border: 1px solid #ddd;
+            margin: 0 5px;
+        }
+        .button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #000;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 10px;
+            text-decoration: none;
+        }
+        .button.add-to-cart {
+            background-color: white;
+            color: black;
+        }
+        .button.buy-now {
+            background-color: black;
+            color: white;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .features div {
+            font-size: 14px;
+        }
+        .features div span {
+            font-size: 24px;
+            display: block;
+            margin-bottom: 5px;
+        }
+    
+        /* Styling for the feature icons */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            font-size: 16px;
+            text-align: center;
+        }
+        .features div {
+            text-align: center;
+        }
+
+        /* Styling for the accordion */
+        .accordion {
+            width: 100%;
+            cursor: pointer;
+            padding: 15px;
+            text-align: left;
+            border: none;
+            outline: none;
+            transition: background-color 0.4s;
+            font-size: 16px;
+            background-color: #f9f9f9;
+            border-top: 1px solid #ddd;
+        }
+        .accordion:after {
+            
+            font-size: 12px;
+            float: right;
+        }
+        .accordion.active:after {
+         
+        }
+        
+        .panel {
+            padding: 0 15px;
+            display: none;
+            overflow: hidden;
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Styling for the share button */
+        .share {
+            margin-top: 20px;
+            font-size: 16px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .share-icon {
+            margin-right: 8px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header id="head">
+        <!---<a href="#"><i class="bi bi-search-heart"></i>></a>-->
+        <a href="#" class="sign"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search-heart" viewBox="0 0 16 16">
+            <path d="M6.5 4.482c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.69 0-5.018"/>
+            <path d="M13 6.5a6.47 6.47 0 0 1-1.258 3.844q.06.044.115.098l3.85 3.85a1 1 0 0 1-1.414 1.415l-3.85-3.85a1 1 0 0 1-.1-.115h.002A6.5 6.5 0 1 1 13 6.5M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11"/>
+        </svg></a>
+        <a href="#" class="logo"><h1>Shop</h1></a>
+        <div class="socials" style="a{cursor: pointer; }">
+            <a href="https://www.instagram.com"><i class="ri-instagram-fill"></i></a>
+            <a href="https://www.instagram.com"><i class="ri-twitter-fill"></i></a>
+            <a href="https://www.instagram.com"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+            <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+        </div>
+</header>
+<nav id="desktop-nav">
+    <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li class="drop-down-menu-nav-shop-main"><a href="#">SHOP <i class="ri-arrow-down-s-line"></i></a>
+            <ul class="drop-down-menu-nav-shop" style="a{
+                cursor: pointer;
+            }">
+                <li><a href="skincare.html">SKINCARE</a></li>
+                <LI><a href="apparel.html">APPAREAL</a></LI>
+                <LI><a href="accer.html">ACCESSORIES</a></LI>
+                <LI><a href="bestseller.html">BESTSELLER</a></LI>
+                <LI><a href="allcollections.html">ALL COLLECTIONS</a></LI>
+            </ul>
+        </li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+
+    </ul>
+
+    </nav>
+    <section style="display: flex;margin-top: 40px;padding-left: 24px;padding-right: 24px;">
+    <section style="padding: 30px 30px 30px 30px" >
+        <img src="https://i.pinimg.com/474x/d1/7d/74/d17d74780089edc418684aaf7d48c9e0.jpg" alt="">
+    </section>
+<section style="padding: 30px 30px 30px 30px">
+    <!-- Subtitle and Title -->
+    <div class="subtitle">Shine Minimal Theme</div>
+    <h1>Candle</h1>
+
+    <!-- Description -->
+    <p class="description">
+        Seitan echo park health goth you probably haven't heard of them hot chicken williamsburg. Synth marfa trust fund vibecession. JOMO church-key before they sold out slow-carb poutine. Occupy organic forage palo santo actually kale chips authentic taiyaki whatever dreamcatcher. Cray edison bulb fanny pack vexillologist typewriter.
+    </p>
+
+    <!-- Price and Tax -->
+    <div class="price">€20,00 EUR</div>
+    <div class="tax">Tax included.</div>
+
+    <!-- Quantity Section -->
+    <div class="quantity">
+        <span>Quantity (2 in cart)</span>
+        <div class="quantity-controls">
+            <button type="button" onclick="decrement()">−</button>
+            <input type="text" id="quantity" value="1" readonly>
+            <button type="button" onclick="increment()">+</button>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <a href="#" class="button add-to-cart">Add to cart</a>
+    <a href="#" class="button buy-now">Buy it now</a>
+
+    
+
+    <script>
+        // Quantity increment and decrement functions
+        function increment() {
+            const quantityInput = document.getElementById('quantity');
+            let quantity = parseInt(quantityInput.value);
+            quantityInput.value = quantity + 1;
+        }
+
+        function decrement() {
+            const quantityInput = document.getElementById('quantity');
+            let quantity = parseInt(quantityInput.value);
+            if (quantity > 1) {
+                quantityInput.value = quantity - 1;
+            }
+        }
+    </script>
+    <!-- Feature Icons -->
+    <div class="features">
+        <div>
+            <span>&#9829;</span> <!-- Heart icon -->
+            <p>Handmade</p>
+        </div>
+        <div>
+            <span>&#127793;</span> <!-- Leaf icon -->
+            <p>Earth Friendly</p>
+        </div>
+        <div>
+            <span>&#128666;</span> <!-- Truck icon -->
+            <p>Fast Shipping</p>
+        </div>
+    </div>
+
+    <!-- Accordion Sections -->
+    <button class="accordion">Instructions</button>
+    <div class="panel">
+        <p>Here are the instructions for using the product...</p>
+    </div>
+
+    <button class="accordion">Returns & Refunds Policy</button>
+    <div class="panel">
+        <p>Read about our returns and refunds policy...</p>
+    </div>
+
+    <button class="accordion">Contact Us</button>
+    <div class="panel">
+        <p>For any queries, feel free to contact us at...</p>
+    </div>
+
+    <!-- Share Button -->
+    <div class="share">
+        <span class="share-icon">&#x21AA;</span> <!-- Share icon -->
+        <span>Share</span>
+    </div>
+
+    <script>
+        // JavaScript for accordion functionality
+        var acc = document.getElementsByClassName("accordion");
+        for (var i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.display === "block") {
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        }
+
+        // Optional: Event listener for the share button
+        document.querySelector('.share').addEventListener('click', function() {
+            alert("Share functionality to be implemented!");
+        });
+    </script>
+</section>
+</section>
+<section id="testimonials">
+    <h1>Testimonials</h1>
+    
+        <div class="test-boxes">
+            <div class="option-box">
+                <img src="https://i.pinimg.com/474x/d2/63/0f/d2630f8a4f9d7d3e26f84fc5a0398e72.jpg" alt="item1">
+                <p class="about">Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>
+                <p class="option-name">Client name</p>
+                
+            </div>
+            <div class="option-box">
+                <img src="https://i.pinimg.com/474x/d2/0b/06/d20b06e6dec465bb7b97eba4923f7e2b.jpg" alt="item1">
+                <p class="about">Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>
+                <p class="option-name">Client name</p>
+                
+            </div>
+            <div class="option-box">
+                <img src="https://i.pinimg.com/474x/d0/73/cf/d073cf739664407db6252af72c905638.jpg" alt="item1">
+                <p class="about">Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>
+                <p class="option-name">Client name</p>
+                </div>
+        </div>
+</section>
+<section class="related-section" style="padding: 44px;">
+    <h2>You may also like</h2>
+
+    <div class="recommended-products">
+        <!-- Product 1 -->
+        <div class="product">
+            <img src="https://mrwallpaper.com/images/high/aesthetic-instagram-chanel-perfume-hrhkgp0ovfvywi2w.jpg" alt="Glow Lotion" ><div class="product-name">Eau de Perfume</div>
+            <div class="product-price">€105,00 EUR</div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product">
+            <img src="https://adorn.ie/wp-content/uploads/2020/02/Adorn-Perfumes-Hers-500x505.jpeg" alt="Glow Lotion" >
+            <div class="product-name">Glow Lotion</div>
+            <div class="product-price">€55,00 EUR</div>
+        </div>
+    </div>
+</section>
+
+<section id="follow">
+    <h1>Follow Us on Instagram</h1>
+    <div class="insta-boxes">
+        <i class="ri-arrow-left-line"></i>
+        
+        <ul class="slide">
+            <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/c4/de/2f/c4de2f30bef688a8ad5b3bdfadbf670e.jpg" alt="" onclick="window.open('https://www.Instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/dd/1a/2e/dd1a2e0a11e966c7e8fbf29a17055228.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/99/06/d7/9906d77f672a04ca7e0f6626cb3ae23d.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li><li class="insta-box">
+        <img src="https://i.pinimg.com/474x/22/49/a0/2249a03eecabc4e7deee157700069313.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+            <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        <li class="insta-box">
+        <img src="https://i.pinimg.com/474x/43/07/15/430715513e5e141a95d478d4e3b43dda.jpg" alt="" onclick="window.open('https://www.instagram.com', '_blank')">
+        </li>
+        </ul>
+        <i class="ri-arrow-right-line"></i>
+    </div>
+</section>
+<section id="footer">
+    <div class="footer-one">
+
+    <div class="quick-links">
+        <h2>Quick Links</h2>
+        <ul >
+            <li onclick="openPagefaq()" style="cursor: pointer;">FAQs</li>
+            <li onclick="openPageProducts()" style="cursor: pointer;">All Collections</li>
+            <li style="cursor: pointer;">Privacy Policy</li>
+            <li style="cursor: pointer;">Returns & Refund Policy</li>
+            <li style="cursor: pointer;">Search</li>
+        </ul>
+    </div>
+    <div class="aboutus">
+        <h2>About us</h2>
+        <p>Share contact information, store details, and brand content with your customers.</p>
+    </div>
+    <div class="logo">
+        <h1>SHOP</h1>
+    </div>
+</div>
+    <div class="Subscribe-icons">
+        <div class="mails">
+        <h2>Subscribe to our emails</h2>
+        <div id="footer-mail" class="mail" >
+        <input id="email" border= type="email" name="contact[email]" class="field__input" value="" aria-required="true" autocorrect="off" autocapitalize="off" autocomplete="email" placeholder="Email" required="">
+        <button type="submit" class="submitbutton" name="commit" style="cursor: pointer;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+              </svg>
+        </button>
+        </div>
+    </div>
+    <div id="footer-socials" class="socials">
+        <a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-fill"></i></a> 
+        <a href="https://www.twitter.com"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.facebook.com"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="profile.html"><i class="ri-bear-smile-fill"></i></a>
+        <a href="shpbag.html"><i class="ri-shopping-bag-fill"></i></a>  
+    </div>
+
+    </div>
+
+</section>
+</body>
+</html>
